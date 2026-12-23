@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 backup
 .env
+# TS incremental build info
+*.tsbuildinfo

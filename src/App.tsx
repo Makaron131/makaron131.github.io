@@ -4,7 +4,6 @@ import { MenuOutlined } from "@ant-design/icons";
 import { Route, Routes, useNavigate, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import Home from "./pages";
-import Solution from "./pages/solution";
 
 function App() {
   const navigate = useNavigate();
@@ -18,10 +17,6 @@ function App() {
     {
       key: "/",
       label: "首页",
-    },
-    {
-      key: "/solution",
-      label: "题解",
     },
   ];
 
@@ -156,7 +151,6 @@ function App() {
       <div className="content">
         <Routes>
           <Route path="/" element={<Home />}></Route>
-          <Route path="/solution" element={<Solution />}></Route>
         </Routes>
       </div>
     </div>
