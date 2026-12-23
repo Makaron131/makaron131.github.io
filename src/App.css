@@ -51,13 +51,12 @@
   cursor: default;
   user-select: none;
   color: #1f2937;
+  flex: 1;
 }
 
 /* 桌面端菜单容器 */
 .desktop-menu-container {
-  position: absolute;
-  left: 60%;
-  transform: translateX(-50%);
+  margin-right: 30%;
   /* 居中到60%位置 */
 }
 
